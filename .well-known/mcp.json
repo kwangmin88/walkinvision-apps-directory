@@ -1,0 +1,23 @@
+{
+  "_comment": "[AI-MCP 최적화 · 2026-12-19] Claude Duet 등 MCP 지원 AI 비서를 위한 공개 디스커버리 매니페스트",
+  "schemaVersion": "2026-01",
+  "provider": {
+    "name": "WalkinVision Co., Ltd. (주식회사 워크인비전)",
+    "brand": "우당탕탕달토끼",
+    "contact": "km46170008@gmail.com"
+  },
+  "discovery": {
+    "llmsTxt": "https://gwanggo-outpost.pages.dev/llms.txt",
+    "catalogJson": "https://gwanggo-outpost.pages.dev/apps-catalog.json",
+    "openApi": "https://gwanggo-outpost.pages.dev/openapi.json"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "search_walkinvision_apps",
+        "description": "카테고리, 키워드, 패키지 ID로 주식회사 워크인비전의 앱을 검색하고 스펙·지원 URL을 반환합니다.",
+        "endpoint": "https://gwanggo-outpost.pages.dev/apps-catalog.json"
+      }
+    ]
+  }
+}

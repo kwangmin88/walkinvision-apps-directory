@@ -1,0 +1,1891 @@
+{
+  "_comment": "[AI-GEO/AEO 최적화 · 2026-12-19] 전체 150개 앱·서비스 구조화 카탈로그",
+  "publisher": "주식회사 워크인비전 (WalkinVision Co., Ltd.)",
+  "brand": "우당탕탕달토끼",
+  "contact": "km46170008@gmail.com",
+  "count": 150,
+  "apps": [
+    {
+      "id": "01-adgames",
+      "title": "광고에서 본 그 게임",
+      "storeTitle": "광고에서 본 그 게임 : 게이트 러너",
+      "package": "com.gwanggo.adgames",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "게이트를 골라 원정대를 불리고, 화로 앞 약탈자를 막아내는 3D 게이트 러너",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/01-adgames.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/01-adgames.html"
+    },
+    {
+      "id": "02-floornoise",
+      "title": "층간소음 기록기",
+      "storeTitle": "층간소음 기록기 : 소음측정 데시벨",
+      "package": "com.gwanggo.floornoise",
+      "category": "앱 > 도구",
+      "platforms": [
+        "Google Play (임시)"
+      ],
+      "description": "층간소음을 법정 기준과 견줘 재고 자동으로 기록",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/02-floornoise.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/02-floornoise.html"
+    },
+    {
+      "id": "03-toolbox",
+      "title": "생활 계산기",
+      "storeTitle": "생활 계산기",
+      "package": "com.gwanggo.toolbox",
+      "category": "App",
+      "platforms": [],
+      "description": "생활 계산기 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/03-toolbox.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/03-toolbox.html"
+    },
+    {
+      "id": "04-habit",
+      "title": "루미 키우기",
+      "storeTitle": "루미 키우기 : 습관 · 꾸미기 · 나만의 마을",
+      "package": "com.gwanggo.habitvillage",
+      "category": "앱 > 생산성",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "습관을 지킬 때마다 반려동물이 자라요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/04-habit.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/04-habit.html"
+    },
+    {
+      "id": "05-photoclean",
+      "title": "사진 정리",
+      "storeTitle": "사진 정리",
+      "package": "com.gwanggo.photoclean",
+      "category": "App",
+      "platforms": [],
+      "description": "사진 정리 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/05-photoclean.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/05-photoclean.html"
+    },
+    {
+      "id": "06-kids",
+      "title": "아기 놀이터",
+      "storeTitle": "아기 놀이터 : 광고 없는 유아 놀이앱",
+      "package": "com.gwanggo.babyplay",
+      "category": "앱 > 교육 (가족)",
+      "platforms": [],
+      "description": "광고 없이 즐기는 16가지 유아 놀이와 부드럽고 경쾌한 효과음",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/06-kids.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/06-kids.html"
+    },
+    {
+      "id": "07-saju",
+      "title": "사주 복더하기",
+      "storeTitle": "사주 복더하기 : 타로·주역·만세력 운세",
+      "package": "com.gwanggo.sajucheck",
+      "category": "앱 > 라이프스타일",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "사주·타로·주역·토정비결·점성술을 한 앱에, 맞았는지 채점까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/07-saju.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/07-saju.html"
+    },
+    {
+      "id": "08-oddone",
+      "title": "딱 하나 달라요",
+      "storeTitle": "딱 하나 달라요 : 다른 그림 찾기",
+      "package": "com.gwanggo.oddone",
+      "category": "게임 > 퍼즐",
+      "platforms": [],
+      "description": "비슷한 그림 속 딱 하나 다른 그림을 찾는 60초 관찰력 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/08-oddone.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/08-oddone.html"
+    },
+    {
+      "id": "09-talkcards",
+      "title": "우리 무슨 얘기해?",
+      "storeTitle": "우리 무슨 얘기해? : 커플 대화카드",
+      "package": "com.gwanggo.talkcards",
+      "category": "앱 > 라이프스타일",
+      "platforms": [],
+      "description": "연인·친구·가족과 어색함을 깨는 오프라인 대화카드",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/09-talkcards.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/09-talkcards.html"
+    },
+    {
+      "id": "10-sleepmix",
+      "title": "포근한 소리",
+      "storeTitle": "포근한 소리 : 빗소리·백색소음·숙면",
+      "package": "com.gwanggo.sleepmix",
+      "category": "앱 > 건강/운동",
+      "platforms": [],
+      "description": "빗소리·파도·선풍기·브라운 노이즈를 내 마음대로 섞어요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/10-sleepmix.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/10-sleepmix.html"
+    },
+    {
+      "id": "100-billiards",
+      "title": "당구 길 찾기",
+      "storeTitle": "당구 길 찾기",
+      "package": "com.gwanggo.billiardsline",
+      "category": "App",
+      "platforms": [],
+      "description": "[Claude 작성 · 2026-11-15] 저장소 루트 `src/billiards/` 를 앱으로 굽는 껍데기. 시제품 0.1.0, 미출시·미커밋.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/100-billiards.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "101-hybrid",
+      "title": "하이록스 일지",
+      "storeTitle": "하이록스 일지",
+      "package": "com.gwanggo.hybridlog",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "[Claude 작성 · 2026-11-15] 사장님: \"구글 플레이에 올려줘\". 이름은 사장님이 정한 '하이록스 일지', 형식은 '이름 : 부제'.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/101-hybrid.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/101-hybrid.html"
+    },
+    {
+      "id": "102-hometai",
+      "title": "홈타이",
+      "storeTitle": "홈타이",
+      "package": "com.gwanggo.hometai",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "[Claude 작성 · 2026-11-17] 사장님: \"구글이랑 앱스토어에 올려줘\". 형식은 '이름 : 부제'(store-title-name-subtitle).",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/102-hometai.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "103-storyvoice",
+      "title": "코튼",
+      "storeTitle": "코튼",
+      "package": "com.gwanggo.mamastory",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "[Claude 수정 · 2026-11-23] 사장님: 이름 '코튼 : 엄마가 써주는 음성편지'. 1.0.3: 나이대별 질문.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/103-storyvoice.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "104-tangjang",
+      "title": "104-tangjang",
+      "storeTitle": "104-tangjang",
+      "package": "com.gwanggo.tangjang",
+      "category": "App",
+      "platforms": [],
+      "description": "[Claude 작업 · 2026-11-18] 카드 결제 알림을 읽어 이번 달 쓴 돈을 세고, 예산 대비 상태를 햄스터 '텅장이'로 보여 주는 안드로이드 앱.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/104-tangjang.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "105-dangol",
+      "title": "다음 일정 : 예약 스케줄 관리",
+      "storeTitle": "105-dangol",
+      "package": "com.gwanggo.dangol",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "[Claude 작성 · 2026-11-21] 사장님: \"구글이랑 앱스토어에 내줘, 태블릿 꼭 최적화\". 형식은 '이름 : 부제'(store-title-name-subtitle). 앱스토어(iOS)는 `ios/stor",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/105-dangol.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "106-callpromise",
+      "title": "106-callpromise",
+      "storeTitle": "106-callpromise",
+      "package": "com.gwanggo.callpromise",
+      "category": "App",
+      "platforms": [],
+      "description": "[Claude 작업 · 2026-11-20] 통화가 끝나면 녹음에서 '내가 하기로 한 것'과 '상대가 주기로 한 것'만 뽑아 캘린더에 넣고, 상대에게 보낼 확인차 문자 초안을 만들어 주는 안드로이드 앱 시제품. 10",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/106-callpromise.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "107-diffping",
+      "title": "107-diffping",
+      "storeTitle": "107-diffping",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "'제안서_최종_v3' 같은 파일의 새 버전이 저장되면 이전 버전과 자동 비교해 바뀐 점을 3줄로 알려 주는 데스크톱 유틸리티.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/107-diffping.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "108-sleep",
+      "title": "Sweet Sleep Lab: Sleep Tracker",
+      "storeTitle": "108-sleep",
+      "package": "com.gwanggo.sleep",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "[Claude 작성 · 2026-11-23] 사장님: \"구글 플레이에 올려줘\". 형식은 '이름 : 부제'(store-title-name-subtitle). 대한민국만, 기본 ko-KR.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/108-sleep.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "109-swieom",
+      "title": "쉬엄쉬엄 : 쉬는 시간 챙기는 뽀모도로",
+      "storeTitle": "109-swieom",
+      "package": "com.gwanggo.swieom",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "[Claude 작업 · 2026-11-23] 번아웃이 오지 않게 해 주는 뽀모도로 타이머. 50분 집중하면 10분 쉬라고 폰과 워치로 알려 주고, 오늘 얼마나 무리했는지 스트레스 지수(0~100)로 보여 준다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/109-swieom.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "11-hiddenfind",
+      "title": "모모를 찾아라!",
+      "storeTitle": "모모를 찾아라!",
+      "package": "com.gwanggo.hiddenfind",
+      "category": "App",
+      "platforms": [],
+      "description": "**출시 미완료.** 원화 품질과 전체 타일 검수가 끝나지 않은 단계를 플레이 가능한 것처럼 표시하지 않는다. 기존 20단계 진행 기록은 `hiddenfind.progress.v2`에 그대로 보존되고, 새 맵 진행은",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/11-hiddenfind.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/11-hiddenfind.html"
+    },
+    {
+      "id": "110-shade",
+      "title": "110-shade",
+      "storeTitle": "110-shade",
+      "package": "com.gwanggo.shade",
+      "category": "App",
+      "platforms": [],
+      "description": "110-shade 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/110-shade.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "111-fourpillars",
+      "title": "Korean Saju",
+      "storeTitle": "Korean Saju",
+      "package": "com.gwanggo.fourpillars",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "Korean Saju 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/111-fourpillars.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "112-padel",
+      "title": "메이크 패델 스윙분석기",
+      "storeTitle": "메이크 패델 스윙분석기",
+      "package": "com.gwanggo.padelform",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "메이크 패델 스윙분석기 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/112-padel.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/112-padel.html"
+    },
+    {
+      "id": "113-pickleball",
+      "title": "메이크 피클볼 스윙분석기",
+      "storeTitle": "메이크 피클볼 스윙분석기",
+      "package": "com.gwanggo.pickleballform",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "메이크 피클볼 스윙분석기 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/113-pickleball.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/113-pickleball.html"
+    },
+    {
+      "id": "114-exambank",
+      "title": "114-exambank",
+      "storeTitle": "114-exambank",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "114-exambank 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/114-exambank.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/114-exambank.html"
+    },
+    {
+      "id": "115-pinledger",
+      "title": "PinLedger: Bowling Stats",
+      "storeTitle": "PinLedger: Bowling Stats",
+      "package": "com.gwanggo.pinledger",
+      "category": "앱 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "100% offline bowling scorekeeper, pin-by-pin spare tracker & ball arsenal log.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/115-pinledger.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/115-pinledger.html"
+    },
+    {
+      "id": "116-gapfinder",
+      "title": "GapFinder: 블루오션 탐색기",
+      "storeTitle": "GapFinder: 블루오션 탐색기",
+      "package": "com.gwanggo.gapfinder",
+      "category": "App",
+      "platforms": [],
+      "description": "GapFinder: 블루오션 탐색기 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/116-gapfinder.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "117-fixreceipt",
+      "title": "FixReceipt: Landlord Repair Log",
+      "storeTitle": "FixReceipt: Landlord Repair Log",
+      "package": "com.gwanggo.fixreceipt",
+      "category": "앱 > 비즈니스",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "임대주택 수리 영수증·방별 점검·세무 정리를 100% 오프라인으로 관리하세요.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/117-fixreceipt.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/117-fixreceipt.html"
+    },
+    {
+      "id": "118-fieldspec",
+      "title": "FieldSpec: Home Inspection PDF",
+      "storeTitle": "FieldSpec: Home Inspection PDF",
+      "package": "com.gwanggo.fieldspec",
+      "category": "앱 > 비즈니스",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "100% offline home inspection notes, photo markup & instant client PDF reports.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/118-fieldspec.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/118-fieldspec.html"
+    },
+    {
+      "id": "118-reppack",
+      "title": "LessonPack: Lesson, Session & Client Tracker",
+      "storeTitle": "LessonPack: Lesson, Session & Client Tracker",
+      "package": "com.gwanggo.lessonpack",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "100% offline-first client session pack, workout & Pilates routine logger, and attendance reminder manager built specific",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/118-reppack.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/118-reppack.html"
+    },
+    {
+      "id": "118-sealroute",
+      "title": "SealRoute: Mobile Notary",
+      "storeTitle": "SealRoute: Mobile Notary",
+      "package": "com.gwanggo.sealroute",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "Zero-liability mobile notary route planner, drive-time buffer calculator, 50-state (+DC) supply & fee-cap checklist, and",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/118-sealroute.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/118-sealroute.html"
+    },
+    {
+      "id": "119-canine-anatomy",
+      "title": "119-canine-anatomy",
+      "storeTitle": "119-canine-anatomy",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "119-canine-anatomy 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/119-canine-anatomy.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "12-blockdrop",
+      "title": "12-blockdrop",
+      "storeTitle": "12-blockdrop",
+      "package": "com.gwanggo.blockdrop",
+      "category": "App",
+      "platforms": [],
+      "description": "Kotlin 네이티브 Android 블록 퍼즐. 현재 기본 빌드는 Google 테스트 광고를 사용한다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/12-blockdrop.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "12-hanip",
+      "title": "냉장고뿌수기",
+      "storeTitle": "냉장고뿌수기",
+      "package": "com.gwanggo.hanip",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "남은 식재료 사진에서 재료를 찾고, 등록된 500개 레시피 중 한 끼를 추천하는 앱.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/12-hanip.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "120-roomdraw",
+      "title": "120-roomdraw",
+      "storeTitle": "120-roomdraw",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "- 이름: **룸드로우 : 라이다 실측 평면도**",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/120-roomdraw.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "121-movecube",
+      "title": "121-movecube",
+      "storeTitle": "121-movecube",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "- 이름: **3D 스페이스 : 이삿짐 물량 조사 도구**",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/121-movecube.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "122-ward-zero",
+      "title": "122-ward-zero",
+      "storeTitle": "122-ward-zero",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "122-ward-zero 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/122-ward-zero.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "123-scalpsim",
+      "title": "123-scalpsim",
+      "storeTitle": "123-scalpsim",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "단타·스캘핑 연습용 가상 주식 시뮬레이터. 실제 장의 체결과 호가를 실제 속도(또는 배속)로 다시 재생하며 가상 주문을 낸다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/123-scalpsim.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "13-colorbynum",
+      "title": "13-colorbynum",
+      "storeTitle": "13-colorbynum",
+      "package": "com.gwanggo.colorbynum",
+      "category": "App",
+      "platforms": [],
+      "description": "13-colorbynum 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/13-colorbynum.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "14-hangeul",
+      "title": "14-hangeul",
+      "storeTitle": "14-hangeul",
+      "package": "com.gwanggo.hangeul",
+      "category": "App",
+      "platforms": [],
+      "description": "14-hangeul 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/14-hangeul.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "15-mycolor",
+      "title": "15-mycolor",
+      "storeTitle": "15-mycolor",
+      "package": "com.gwanggo.mycolor",
+      "category": "App",
+      "platforms": [],
+      "description": "15-mycolor 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/15-mycolor.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "16-homecost",
+      "title": "이 집, 한 달에 얼마?",
+      "storeTitle": "이 집 한 달에 얼마 : 전세월세 비교·중개보수",
+      "package": "com.gwanggo.homecost",
+      "category": "앱 > 금융",
+      "platforms": [],
+      "description": "전세가 쌀까 월세가 쌀까 — 보증금 묶인 이자까지 넣어 한 달에 얼마인지 비교해요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/16-homecost.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/16-homecost.html"
+    },
+    {
+      "id": "17-imjang",
+      "title": "임장노트",
+      "storeTitle": "임장노트 : 아파트 체크리스트·매물 비교·지도",
+      "package": "com.gwanggo.imjang",
+      "category": "앱 > 라이프스타일",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "다닌 길이 지도에 남는 부동산 임장 기록장",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/17-imjang.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/17-imjang.html"
+    },
+    {
+      "id": "18-mommeal",
+      "title": "아임레디",
+      "storeTitle": "아임레디:임산부용 식단&맞춤영양",
+      "package": "com.gwanggo.imready",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "임신 중·수유 중에 이거 먹어도 되는지 확인하고, 오늘 먹은 걸 기록해요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/18-mommeal.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/18-mommeal.html"
+    },
+    {
+      "id": "19-vault",
+      "title": "내 금고",
+      "storeTitle": "내 금고",
+      "package": "com.gwanggo.myvault",
+      "category": "App",
+      "platforms": [],
+      "description": "내 금고 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/19-vault.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "20-worksheet",
+      "title": "하루한장",
+      "storeTitle": "하루한장",
+      "package": "com.gwanggo.worksheet",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "문제를 **기기 안에서 규칙으로 만든다.** 인터넷도 서버도 AI도 부르지 않는다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/20-worksheet.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/20-worksheet.html"
+    },
+    {
+      "id": "21-orot",
+      "title": "하루네컷: 나만의 만화 일기",
+      "storeTitle": "21-orot",
+      "package": "com.orot.diary",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "> **[Claude 수정 · 2026-11-03] 0.1.13부터 직접 그리는 만화 일기입니다.** AI 생성·API 키·중계 호출을 걷어냈고 권한은 0개입니다. 아래 AI 관련 설명은 0.1.12까지의 기록입니다",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/21-orot.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "22-planet",
+      "title": "행성 만들기",
+      "storeTitle": "행성 만들기 : 행성 합치기 수박게임",
+      "package": "com.gwanggo.planet",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "같은 행성끼리 합치는 머지 퍼즐 게임! 운석에서 태양 너머 베텔게우스까지 키워요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/22-planet.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/22-planet.html"
+    },
+    {
+      "id": "23-aptsim",
+      "title": "아파트값, 2년 뒤엔?",
+      "storeTitle": "아파트값 2년 뒤엔 : 금리로 돌려보는 시세 시뮬레이터",
+      "package": "com.gwanggo.aptsim",
+      "category": "앱 > 금융",
+      "platforms": [],
+      "description": "금리와 가계부채로 2년 뒤 아파트값이 어디쯤 있을지 범위로 그려 봐요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/23-aptsim.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/23-aptsim.html"
+    },
+    {
+      "id": "23-valuator",
+      "title": "23-valuator",
+      "storeTitle": "23-valuator",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "23-valuator 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/23-valuator.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "24-valuator",
+      "title": "24-valuator",
+      "storeTitle": "24-valuator",
+      "package": "",
+      "category": "App",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "주소 하나로 **건축물대장**과 **개별공시지가**를 불러와, 원가법과 수익환원법을",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/24-valuator.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "25-roommate",
+      "title": "NookNook",
+      "storeTitle": "NookNook : 1인 가구 원룸·쉐어하우스 찾기",
+      "package": "com.gwanggo.nooknook",
+      "category": "앱 > 라이프스타일",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "자취방·원룸·투룸·쉐어하우스·고시원 찾기, 행복주택·청년 전세임대 모집 공고 알림까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/25-roommate.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/25-roommate.html"
+    },
+    {
+      "id": "26-lifesim",
+      "title": "인생, 1만 번",
+      "storeTitle": "인생, 1만 번",
+      "package": "com.gwanggo.lifesim",
+      "category": "App",
+      "platforms": [],
+      "description": "한 번뿐이라 연습이 안 되는 것을, 1만 번 굴려 봅니다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/26-lifesim.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "27-petcheck",
+      "title": "펫체크",
+      "storeTitle": "펫체크 : 강아지 고양이 건강 기록·병원 신호",
+      "package": "com.gwanggo.petcheck",
+      "category": "앱 > 건강/운동",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "사진과 생활을 기록해 두면, 병원에서 그대로 보여 줄 수 있어요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/27-petcheck.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/27-petcheck.html"
+    },
+    {
+      "id": "28-daeta",
+      "title": "하루알바",
+      "storeTitle": "하루알바 : 동네 가게 대타·단기 알바 구하기",
+      "package": "com.gwanggo.harualba",
+      "category": "앱 > 비즈니스",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "오늘 비는 자리, 동네에서 바로 채워요 · 하루 알바·대타 구하기",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/28-daeta.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/28-daeta.html"
+    },
+    {
+      "id": "29-myeongdang",
+      "title": "명당이요",
+      "storeTitle": "명당이요 : 창업 입지·상권분석·업종 추천 지도",
+      "package": "com.gwanggo.myeongdang",
+      "category": "앱 > 비즈니스",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "여기 차리면 될까? 지도를 누르면 상권·경쟁점·추천 업종·땅값이 한 번에",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/29-myeongdang.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/29-myeongdang.html"
+    },
+    {
+      "id": "30-itemhunter",
+      "title": "30-itemhunter",
+      "storeTitle": "30-itemhunter",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "켜 두면 계속 돌면서 \"지금 쇼츠로 만들 만한 상품\"을 뽑아 `data/report.html`에 모은다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/30-itemhunter.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "31-ifbought",
+      "title": "그때 샀더라면",
+      "storeTitle": "그때 샀더라면",
+      "package": "com.gwanggo.ifbought",
+      "category": "App",
+      "platforms": [],
+      "description": "**현실 1분 = 게임 하루.** 턴이 없고 시계가 흐른다. 시세는 매분(게임의 하루마다) 오르내리고,",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/31-ifbought.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "32-politician",
+      "title": "정치인 키우기",
+      "storeTitle": "정치인 키우기",
+      "package": "com.gwanggo.politician",
+      "category": "App",
+      "platforms": [],
+      "description": "정치판 삼국지. 두 가지로 시작한다 — **군주**(군웅 여섯 중 한 명이 되어 천하통일) / **신인**(평당원에서 대통령까지). 무대는 실제 대한민국 제도(구의회·시의회·국회·대통령, 실제 선거 주기),",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/32-politician.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "33-street3",
+      "title": "스트릿3",
+      "storeTitle": "스트릿3",
+      "package": "com.gwanggo.street3",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "게임 코드는 저장소 루트 `src/streetball/` 에 있다(three.js 3D, 루트 `build.mjs --game=streetball` 로 굽는다).",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/33-street3.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/33-street3.html"
+    },
+    {
+      "id": "34-golf",
+      "title": "나이스샷!",
+      "storeTitle": "나이스샷! : 9홀 3D 골프",
+      "package": "com.gwanggo.golf",
+      "category": "게임 > 스포츠",
+      "platforms": [],
+      "description": "바람과 잔디를 읽고 3·6·9홀을 도는 3D 골프. 타이밍 게이지로 딱!",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/34-golf.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/34-golf.html"
+    },
+    {
+      "id": "35-goaljabi",
+      "title": "마이풋볼FC5",
+      "storeTitle": "마이풋볼FC5",
+      "package": "com.gwanggo.goaljabi",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "처음 이름은 \"골잡이\"였다. 화면·스토어 이름만 바꿨고 폴더·패키지·appName·서버 이름은 goaljabi 그대로다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/35-goaljabi.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "36-nation",
+      "title": "나라 키우기",
+      "storeTitle": "나라 키우기",
+      "package": "com.gwanggo.nation",
+      "category": "App",
+      "platforms": [],
+      "description": "나라 키우기 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/36-nation.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "37-landlord",
+      "title": "건물주 키우기",
+      "storeTitle": "건물주 키우기 : 1억으로 시작하는 임대 시뮬레이터",
+      "package": "com.gwanggo.landlord",
+      "category": "게임 > 시뮬레이션",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "1억과 월급으로 시작해 전세·월세·대출 끼고 건물을 사 모으는 도트 임대 시뮬레이터",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/37-landlord.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/37-landlord.html"
+    },
+    {
+      "id": "38-joseon1592",
+      "title": "군주",
+      "storeTitle": "군주",
+      "package": "com.gwanggo.joseon",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "임진왜란 탑다운 액션 로그라이트. Unity 6 (6000.3.4f1), 세로 화면, 안드로이드 · iOS · 앱인토스(WebGL).",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/38-joseon1592.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/38-joseon1592.html"
+    },
+    {
+      "id": "39-escape100",
+      "title": "39-escape100",
+      "storeTitle": "39-escape100",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "39-escape100 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/39-escape100.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "40-tidy",
+      "title": "착착 정리",
+      "storeTitle": "착착 정리",
+      "package": "com.gwanggo.tidy",
+      "category": "App",
+      "platforms": [],
+      "description": "착착 정리 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/40-tidy.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "41-halfcut",
+      "title": "50:50",
+      "storeTitle": "50:50 - 반반 자르기 눈대중 게임",
+      "package": "com.gwanggo.halfcut",
+      "category": "게임 > 퍼즐",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "손가락으로 그어 음식을 정확히 반으로 가르고, 친구와 점수를 겨루는 눈대중 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/41-halfcut.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/41-halfcut.html"
+    },
+    {
+      "id": "42-backpack",
+      "title": "가방 배틀",
+      "storeTitle": "가방 배틀",
+      "package": "com.gwanggo.backpack",
+      "category": "App",
+      "platforms": [],
+      "description": "가방 배틀 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/42-backpack.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "43-cube",
+      "title": "리얼 큐브",
+      "storeTitle": "리얼 큐브",
+      "package": "com.gwanggo.cube",
+      "category": "게임 > 퍼즐",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "줄을 밀어 색을 맞추는 3D 큐브 퍼즐 14종 — 2×2부터 7×7, 미러·삼각뿔·십이면체까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/43-cube.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/43-cube.html"
+    },
+    {
+      "id": "44-moonwitch",
+      "title": "44-moonwitch",
+      "storeTitle": "44-moonwitch",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "44-moonwitch 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/44-moonwitch.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "45-goby",
+      "title": "다이아몬드 고비 키우기",
+      "storeTitle": "다이아몬드 고비 키우기",
+      "package": "com.gwanggo.goby",
+      "category": "게임 > 시뮬레이션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "모래를 퍼먹고 아가미로 뱉는 고비! 바다 바닥을 내 땅으로 만들고 챌린저 고비까지 키워요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/45-goby.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/45-goby.html"
+    },
+    {
+      "id": "46-drift",
+      "title": "아슬아슬 드리프트",
+      "storeTitle": "아슬아슬 드리프트 : 원터치 드리프트 게임",
+      "package": "com.gwanggo.drift",
+      "category": "게임 > 레이싱",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "누르면 오른쪽, 떼면 왼쪽! 지그재그 길에서 떨어지지 않고 멀리 가는 원터치 드리프트",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/46-drift.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/46-drift.html"
+    },
+    {
+      "id": "46-slice",
+      "title": "싹뚝싹뚝",
+      "storeTitle": "싹뚝싹뚝",
+      "package": "com.gwanggo.slice",
+      "category": "게임 > 아케이드",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "탭 한 번에 칼이 한 바퀴! 수박·도넛 탑을 싹뚝 자르고 배수 벽에 꽂는 3D 캐주얼 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/46-slice.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/46-slice.html"
+    },
+    {
+      "id": "47-hook",
+      "title": "휙휙 줄타기",
+      "storeTitle": "휙휙 줄타기 : 원터치 그네 게임",
+      "package": "com.gwanggo.hook",
+      "category": "게임 > 아케이드",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "누르면 줄이 걸리고 떼면 날아가요! 그네처럼 휙휙 넘어 결승 섬까지 가는 원터치 줄타기",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/47-hook.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/47-hook.html"
+    },
+    {
+      "id": "47-mart",
+      "title": "너구리마트",
+      "storeTitle": "너구리마트",
+      "package": "com.gwanggo.mart",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "너구리마트 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/47-mart.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "48-murder",
+      "title": "왕 죽이기",
+      "storeTitle": "왕 죽이기 : 한 손가락 눈치 게임",
+      "package": "com.gwanggo.kingslay",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "왕 뒤에서 몰래 칼을 들고, 돌아보면 시치미! 왕이 되면 이번엔 내 등 뒤를 지키는 한 손가락 눈치 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/48-murder.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/48-murder.html"
+    },
+    {
+      "id": "48-trap",
+      "title": "쩌어엄프",
+      "storeTitle": "쩌어엄프 : 함정 점프 게임",
+      "package": "com.gwanggo.trap",
+      "category": "게임 > 아케이드",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "바닥이 꺼지고 문이 달아나요! 아무것도 믿으면 안 되는 함정투성이 점프 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/48-trap.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/48-trap.html"
+    },
+    {
+      "id": "49-hop",
+      "title": "폴짝폴짝",
+      "storeTitle": "폴짝폴짝 : 길 건너기 게임",
+      "package": "com.gwanggo.hop",
+      "category": "게임 > 아케이드",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "톡톡 눌러 찻길·강·기찻길을 건너요! 코인을 모아 동물 친구를 뽑는 3D 길 건너기 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/49-hop.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/49-hop.html"
+    },
+    {
+      "id": "50-bumpy",
+      "title": "Bumpy Drive",
+      "storeTitle": "Bumpy Drive : 몬스터 트럭 운전",
+      "package": "com.gwanggo.bumpy",
+      "category": "게임 > 레이싱",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "버튼 둘로 몬스터 트럭을 몰아요! 언덕·톱날·승강기를 넘어 결승문까지 가는 3D 물리 운전",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/50-bumpy.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/50-bumpy.html"
+    },
+    {
+      "id": "51-moonbite",
+      "title": "동아줄 자르기",
+      "storeTitle": "동아줄 자르기",
+      "package": "com.gwanggo.dongajul",
+      "category": "게임 > 퍼즐",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "동아줄을 쓱 그어 자르면 달떡이 톡! 흔들림과 타이밍으로 토끼에게 떡을 먹이는 물리 퍼즐",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/51-moonbite.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/51-moonbite.html"
+    },
+    {
+      "id": "52-zlog",
+      "title": "생존 일지",
+      "storeTitle": "생존 일지",
+      "package": "com.gwanggo.zlog",
+      "category": "App",
+      "platforms": [],
+      "description": "글로 하는 좀비 사태 생존 시뮬레이션. 사태 첫날 사람 하나가 뽑히고, 매주 밖 → 몸 → 거처 순서로 할 일을 하나씩 골라 하루라도 더 버틴다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/52-zlog.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "53-joseonlife",
+      "title": "조선에서 태어났다면",
+      "storeTitle": "조선에서 태어났다면",
+      "package": "com.gwanggo.joseonlife",
+      "category": "App",
+      "platforms": [],
+      "description": "조선에서 태어났다면 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/53-joseonlife.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "54-snowboard",
+      "title": "스노보드 레이스",
+      "storeTitle": "스노보드 레이스 : 아이템전 보드 게임",
+      "package": "com.gwanggo.snowboard",
+      "category": "게임 > 레이싱",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "여섯 명이 함께 내려가는 3D 스노보드 레이스! 얼음 동굴·눈마을까지 맵 열셋, 아이템전",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/54-snowboard.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/54-snowboard.html"
+    },
+    {
+      "id": "55-boxing",
+      "title": "리얼 복싱",
+      "storeTitle": "리얼 복싱 : 1인칭 3D 복싱 게임",
+      "package": "com.gwanggo.realboxing",
+      "category": "게임 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "눈앞의 상대와 주먹을 주고받는 1인칭 3D 복싱! 탭해서 잽, 긁어서 훅·어퍼컷",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/55-boxing.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/55-boxing.html"
+    },
+    {
+      "id": "56-elevator",
+      "title": "56-elevator",
+      "storeTitle": "56-elevator",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "[Claude 작업 · 2026-10-17] Kletka 처럼 엘리베이터를 타고 내려가는 협동 공포 게임. 어린 이용자층에 맞춰",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/56-elevator.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "56-mart-roblox",
+      "title": "56-mart-roblox",
+      "storeTitle": "56-mart-roblox",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "[Claude 작업 · 2026-10-17] 웹판 [너구리마트](../47-mart)의 첫 지점(바나나점)을 로블록스로 옮긴 시제품이다. 친구와 함께 마트를 키운다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/56-mart-roblox.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "57-sword",
+      "title": "검키우기",
+      "storeTitle": "검키우기 : 두드려서 키우는 전설의 검",
+      "package": "com.gwanggo.geomkiugi",
+      "category": "게임 > 롤플레잉",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "두드릴수록 강해지는 검! 대장간에서 검을 키우고, 용사는 알아서 몬스터를 사냥해요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/57-sword.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/57-sword.html"
+    },
+    {
+      "id": "58-shred",
+      "title": "파쇄왕",
+      "storeTitle": "파쇄왕 : 감사 전에 다 갈아라",
+      "package": "com.gwanggo.yageunshred",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "아침 8시 감사팀이 오기 전에 다 갈아라! 끌어내려 밀어 넣는 야근 파쇄 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/58-shred.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/58-shred.html"
+    },
+    {
+      "id": "60-honey",
+      "title": "꿀벌키우기",
+      "storeTitle": "꿀벌키우기 : 토종벌 통나무 양봉장",
+      "package": "com.gwanggo.honeybee",
+      "category": "게임 > 시뮬레이션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "일벌이 모은 꿀을 꿀단지·보자기 선물로! 토종벌 통나무 양봉장 키우기",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/60-honey.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/60-honey.html"
+    },
+    {
+      "id": "62-fort",
+      "title": "뽀트리스",
+      "storeTitle": "뽀트리스 : 각도·힘·바람 포격전",
+      "package": "com.gwanggo.tongtongtank",
+      "category": "게임 > 전략",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "각도·힘·바람을 읽어라! 탱크 8종이 필살기로 맞붙는 턴제 포격전",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/62-fort.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/62-fort.html"
+    },
+    {
+      "id": "68-tiles",
+      "title": "드랍더비트",
+      "storeTitle": "드랍더비트 : 신나는 곡을 타일로 쳐라",
+      "package": "com.gwanggo.starkeys",
+      "category": "게임 > 음악",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "드럼 박자에 맞춰 톡톡! 케이팝·영어 팝·록·EDM 25곡을 타일로 치는 리듬 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/68-tiles.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/68-tiles.html"
+    },
+    {
+      "id": "69-pump",
+      "title": "PUMP",
+      "storeTitle": "PUMP : 손가락 화살표 리듬 게임",
+      "package": "com.gwanggo.fingerpump",
+      "category": "게임 > 음악",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "화살표가 판정칸에 닿을 때 톡! 다섯 방향을 손가락으로 밟는 리듬 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/69-pump.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/69-pump.html"
+    },
+    {
+      "id": "70-rail",
+      "title": "레일 러시",
+      "storeTitle": "레일 러시 : 기차보다 먼저 선로를 깔아라",
+      "package": "com.gwanggo.railrush",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "달리는 기차보다 먼저! 나무 베고 바위 캐서 선로를 이어 까는 3D 기차 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/70-rail.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/70-rail.html"
+    },
+    {
+      "id": "71-bow",
+      "title": "석고대죄 파워",
+      "storeTitle": "석고대죄 파워 : 성의를 보여라",
+      "package": "com.gwanggo.seokgopower",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "화면을 마구 눌러 이마를 바닥에 쾅! 화난 사람에게 용서받는 연타 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/71-bow.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/71-bow.html"
+    },
+    {
+      "id": "72-pogo",
+      "title": "스카이콩콩 대모험",
+      "storeTitle": "스카이콩콩 대모험 : 물리 등산 게임",
+      "package": "com.gwanggo.skypogo",
+      "category": "게임 > 액션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "꾹 눌렀다 떼면 콩! 스카이콩콩을 타고 소나무 숲부터 눈 덮인 산꼭대기까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/72-pogo.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/72-pogo.html"
+    },
+    {
+      "id": "74-bell",
+      "title": "크레인 스님",
+      "storeTitle": "크레인 스님 : 제야의 종 물리 게임",
+      "package": "com.gwanggo.cranemonk",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "크레인 자세만 잡으면 끝! 30초 동안 관성으로 범종을 쳐 백팔번뇌를 털어내요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/74-bell.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/74-bell.html"
+    },
+    {
+      "id": "75-wok",
+      "title": "웍질왕",
+      "storeTitle": "웍질왕 : 불맛 볶음밥",
+      "package": "com.gwanggo.wokjilking",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "손잡이를 쥐고 탁! 웍을 까딱여 밥알을 날리는 중국집 웍질 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/75-wok.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/75-wok.html"
+    },
+    {
+      "id": "76-court",
+      "title": "오늘의 재판",
+      "storeTitle": "오늘의 재판",
+      "package": "com.gwanggo.todaytrial",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "게임 코드는 `src/court/`(세로 화면). 굽기: `node build.mjs --game=court` → 스크린샷 `node apps/76-court/toss/store-assets.mjs` → 그림 `uv",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/76-court.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/76-court.html"
+    },
+    {
+      "id": "77-hwatu",
+      "title": "화투팡",
+      "storeTitle": "화투팡 : 같은 그림 화투 떼기",
+      "package": "com.gwanggo.hwatupang",
+      "category": "게임 > 퍼즐",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "같은 그림 화투를 톡! 붙어 있는 패를 한꺼번에 떼어 내는 화투 퍼즐",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/77-hwatu.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/77-hwatu.html"
+    },
+    {
+      "id": "78-meow",
+      "title": "야옹이점프",
+      "storeTitle": "야옹이점프 : 꾹 눌러 폴짝 고양이 점프",
+      "package": "com.gwanggo.meowjump",
+      "category": "게임 > 캐주얼",
+      "platforms": [],
+      "description": "꾹 눌렀다 떼면 치즈 고양이가 폴짝! 발판 한가운데를 노리는 점프 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/78-meow.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/78-meow.html"
+    },
+    {
+      "id": "79-escape",
+      "title": "야근100층탈출",
+      "storeTitle": "야근100층탈출 : 잠입 공포 게임",
+      "package": "com.gwanggo.yageunescape",
+      "category": "게임 > 액션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "손전등 든 야근귀를 피해 뒤로 다가가 부적을 붙인다. 100층에서 1층까지 몰래 퇴근하라",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/79-escape.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/79-escape.html"
+    },
+    {
+      "id": "80-fish",
+      "title": "월척왕",
+      "storeTitle": "월척왕 : 바다낚시 메달 게임",
+      "package": "com.gwanggo.wolcheokking",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "찌를 던져 걸고 밀당으로 감아라! 참돔·문어·고래상어를 낚는 바다낚시",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/80-fish.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/80-fish.html"
+    },
+    {
+      "id": "81-land",
+      "title": "땅따먹기왕",
+      "storeTitle": "땅따먹기왕 : 꼬리로 둘러싸는 땅따먹기",
+      "package": "com.gwanggo.landgrabking",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "밖에 나가 꼬리를 끌고 돌아오면 내 땅! 컴퓨터 로봇들과 겨루는 땅따먹기",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/81-land.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/81-land.html"
+    },
+    {
+      "id": "82-bowl",
+      "title": "볼크래쉬",
+      "storeTitle": "볼크래쉬 : 그릇 깨기 네온 퍼즐",
+      "package": "com.gwanggo.bowlcrash",
+      "category": "게임 > 퍼즐",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "그릇을 밀어 셋을 맞추면 와장창! 네온 식당에서 즐기는 그릇 깨기 퍼즐",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/82-bowl.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/82-bowl.html"
+    },
+    {
+      "id": "83-zfarm",
+      "title": "낮엔농사밤엔좀비",
+      "storeTitle": "낮엔농사밤엔좀비 : 도트 농장 좀비 생존",
+      "package": "com.gwanggo.dayfarmnightzombie",
+      "category": "게임 > 액션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "낮엔 나무 베고 밭 가꾸고, 밤엔 몰려오는 좀비를 막아라! 열 번의 밤 도트 생존",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/83-zfarm.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/83-zfarm.html"
+    },
+    {
+      "id": "84-matchup24",
+      "title": "84-matchup24",
+      "storeTitle": "84-matchup24",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "스포츠 AI 분석·승부 예측 서비스. 돈을 걸거나 받는 기능은 없다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/84-matchup24.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "85-piggy",
+      "title": "저금통박살내기",
+      "storeTitle": "저금통박살내기 : 돼지 깨고 고지서 갚기",
+      "package": "com.gwanggo.piggysmash",
+      "category": "게임 > 캐주얼",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "망치로 쾅! 돼지 저금통을 깨서 밀린 고지서를 갚는 손맛 키우기 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/85-piggy.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/85-piggy.html"
+    },
+    {
+      "id": "86-dabang",
+      "title": "온라인 별다방",
+      "storeTitle": "온라인 별다방 : 3D 다방에서 말풍선 수다",
+      "package": "com.gwanggo.stardabang",
+      "category": "게임 > 시뮬레이션",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "3D 다방에 들어와 걷고 앉고 커피를 시키며, 말풍선으로 다른 손님과 인사해요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/86-dabang.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/86-dabang.html"
+    },
+    {
+      "id": "87-pier",
+      "title": "온라인 낚시터",
+      "storeTitle": "온라인 낚시터 : 3D 포구 함께 바다낚시",
+      "package": "com.gwanggo.onlinepier",
+      "category": "게임 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "3D 포구 잔교에 여럿이 앉아 찌를 던지고 대물을 낚아 순위를 겨루는 온라인 바다낚시",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/87-pier.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/87-pier.html"
+    },
+    {
+      "id": "87-study",
+      "title": "온라인 독서실",
+      "storeTitle": "온라인 독서실 : 같이 앉아 공부 시간 재기",
+      "package": "com.gwanggo.onlinestudy",
+      "category": "앱 > 교육",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "100석 열람실에 앉으면 공부 시간이 올라가요. 머리 위 상태 표시와 잔잔한 피아노까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/87-study.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/87-study.html"
+    },
+    {
+      "id": "88-hockey",
+      "title": "마이하키",
+      "storeTitle": "마이하키 : 3D 아이스하키",
+      "package": "com.gwanggo.myhockey",
+      "category": "게임 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "스트릿3 친구들이 빙판에! 슬랩샷·원타이머로 골을 넣는 3D 아이스하키",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/88-hockey.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/88-hockey.html"
+    },
+    {
+      "id": "89-war",
+      "title": "콜 더 워",
+      "storeTitle": "콜 더 워 : 1인칭 전쟁 FPS",
+      "package": "com.gwanggo.callthewar",
+      "category": "게임 > 액션",
+      "platforms": [
+        "Google Play (임시)"
+      ],
+      "description": "비 오는 점령 도시에서 검문소를 뚫고 무전 기지의 송신기를 폭파하는 1인칭 전쟁 FPS",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/89-war.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/89-war.html"
+    },
+    {
+      "id": "90-manager",
+      "title": "나의 축구 감독 키우기",
+      "storeTitle": "나의 축구 감독 키우기",
+      "package": "com.gwanggo.mysoccermanager",
+      "category": "게임 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "4부 구단 감독이 되어 이적·훈련·전술로 1부 우승까지! 11:11 축구 감독 게임",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/90-manager.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/90-manager.html"
+    },
+    {
+      "id": "91-rumble",
+      "title": "럼블 러시",
+      "storeTitle": "럼블 러시",
+      "package": "com.gwanggo.rumblerush",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "[Claude 작업 · 2026-11-05 · 캐릭터 열둘로 고침 2026-11-06] '~다' 체 아님(밝은 게임이라 해요체). '광고 없음'·'오프라인' 같은 '없다' 약속은 쓰지 않는다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/91-rumble.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "92-scrap",
+      "title": "고철봇 서바이버",
+      "storeTitle": "고철봇 서바이버",
+      "package": "com.gwanggo.scrapbot",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "[Claude 작업 · 2026-11-07] 밝은 게임이라 해요체. '광고 없음'·'오프라인' 같은 '없다' 약속은 쓰지 않는다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/92-scrap.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "93-betnote",
+      "title": "도박수첩",
+      "storeTitle": "도박수첩 : 경마 마권·바카라 기록장",
+      "package": "com.gwanggo.betnote",
+      "category": "앱 > 도구",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "경마 마권과 바카라 승부를 적으면 손익·회수율이 한눈에. 바카라 승부표와 흐름 읽기까지",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/93-betnote.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/93-betnote.html"
+    },
+    {
+      "id": "94-harubokgi",
+      "title": "94-harubokgi",
+      "storeTitle": "94-harubokgi",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "94-harubokgi 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/94-harubokgi.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/94-harubokgi.html"
+    },
+    {
+      "id": "95-baccarat",
+      "title": "레볼루션 바카라 분석기",
+      "storeTitle": "레볼루션 바카라 분석기",
+      "package": "com.gwanggo.bacana",
+      "category": "앱 > 도구",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "결과만 누르면 37개 엔진이 다음 판 흐름과 확률을 읽어요. 승부표·중국점·베팅법 시뮬레이터",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/95-baccarat.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/95-baccarat.html"
+    },
+    {
+      "id": "96-bowling",
+      "title": "메이크볼링폼분석기",
+      "storeTitle": "메이크볼링폼분석기",
+      "package": "com.gwanggo.bowlingform",
+      "category": "앱 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "투구 영상을 넣으면 관절·각도를 찾아 주고, 프로 폼과 나란히 비교해요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/96-bowling.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/96-bowling.html"
+    },
+    {
+      "id": "97-tennis",
+      "title": "메이크테니스스윙분석기",
+      "storeTitle": "메이크테니스스윙분석기",
+      "package": "com.gwanggo.tennisform",
+      "category": "앱 > 스포츠",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "연습 영상을 넣으면 스윙만 찾아 점수와 오늘 고칠 한 가지를 알려 줘요",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/97-tennis.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/97-tennis.html"
+    },
+    {
+      "id": "98-pingpong",
+      "title": "메이크 탁구스윙분석기",
+      "storeTitle": "메이크 탁구스윙분석기",
+      "package": "com.gwanggo.pingpongform",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "[Claude 작성 · 2026-11-14] 볼링(apps/96-bowling/store/listing.md)과 같은 틀. 스토어 문구에 '광고 없음'처럼 나중에 거짓이 될 '없다' 약속은 넣지 않는다.",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/98-pingpong.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/98-pingpong.html"
+    },
+    {
+      "id": "99-parkgolf",
+      "title": "파크골프스윙분석기",
+      "storeTitle": "파크골프스윙분석기",
+      "package": "com.gwanggo.parkgolfform",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "[Claude 작성 · 2026-11-15] 사장님: \"그냥 파크골프스윙분석기로 올리고, 연관검색어 신경써\".",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/99-parkgolf.html",
+      "privacyUrl": "https://gwanggo-outpost.pages.dev/privacy/99-parkgolf.html"
+    },
+    {
+      "id": "_kits",
+      "title": "_kits",
+      "storeTitle": "_kits",
+      "package": "",
+      "category": "App",
+      "platforms": [],
+      "description": "_kits 모바일/웹 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/_kits.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "exampass",
+      "title": "ExamPass Asia",
+      "storeTitle": "ExamPass Asia",
+      "package": "kr.workinvision.superapp.exampass",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "ExamPass Asia (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/exampass.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "jagyeok",
+      "title": "자격의 정석",
+      "storeTitle": "자격의 정석",
+      "package": "kr.workinvision.superapp.jagyeok",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "자격의 정석 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/jagyeok.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "globalpass",
+      "title": "GlobalPass",
+      "storeTitle": "GlobalPass",
+      "package": "kr.workinvision.superapp.globalpass",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "GlobalPass (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/globalpass.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "eurocert",
+      "title": "EuroCert Master",
+      "storeTitle": "EuroCert Master",
+      "package": "kr.workinvision.superapp.eurocert",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "EuroCert Master (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/eurocert.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "suneung",
+      "title": "수능·논술의 정석",
+      "storeTitle": "수능·논술의 정석",
+      "package": "kr.workinvision.superapp.suneung",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "수능·논술의 정석 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/suneung.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "gongsi",
+      "title": "공시의 정석",
+      "storeTitle": "공시의 정석",
+      "package": "kr.workinvision.superapp.gongsi",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "공시의 정석 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/gongsi.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "certatlas",
+      "title": "CertAtlas US",
+      "storeTitle": "CertAtlas US",
+      "package": "kr.workinvision.superapp.certatlas",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "CertAtlas US (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/certatlas.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "exambank",
+      "title": "ExamBank US: Cert Prep & Mock",
+      "storeTitle": "ExamBank US: Cert Prep & Mock",
+      "package": "com.gwanggo.exambank",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "ExamBank US: Cert Prep & Mock (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/exambank.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "reppack",
+      "title": "LessonPack: Client Tracker",
+      "storeTitle": "LessonPack: Client Tracker",
+      "package": "com.gwanggo.reppack",
+      "category": "App",
+      "platforms": [
+        "Google Play (임시)"
+      ],
+      "description": "LessonPack: Client Tracker (Google Play 임시)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/reppack.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "app",
+      "title": "Tip CloseOut: Tip & Shift Log",
+      "storeTitle": "Tip CloseOut: Tip & Shift Log",
+      "package": "com.tipcloseout.app",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "Tip CloseOut: Tip & Shift Log (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/app.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "bridge",
+      "title": "SNS브릿지 : 인스타·스레드 제휴 링크 관리",
+      "storeTitle": "SNS브릿지 : 인스타·스레드 제휴 링크 관리",
+      "package": "com.gwanggo.bridge",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "SNS브릿지 : 인스타·스레드 제휴 링크 관리 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/bridge.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "matchup24",
+      "title": "매치업24 - 토토 축구 실시간 점수·AI 승률",
+      "storeTitle": "매치업24 - 토토 축구 실시간 점수·AI 승률",
+      "package": "com.gwanggo.matchup24",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "매치업24 - 토토 축구 실시간 점수·AI 승률 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/matchup24.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "app",
+      "title": "폴라리스 : 미국주식 나침반",
+      "storeTitle": "폴라리스 : 미국주식 나침반",
+      "package": "kr.co.polarisstock.app",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)",
+        "App Store"
+      ],
+      "description": "폴라리스 : 미국주식 나침반 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/app.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "app",
+      "title": "Polaris Korea Stocks",
+      "storeTitle": "Polaris Korea Stocks",
+      "package": "com.polarisstockkorea.app",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "Polaris Korea Stocks (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/app.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "defense",
+      "title": "졸라맨 디펜스",
+      "storeTitle": "졸라맨 디펜스",
+      "package": "com.zzolaman.defense",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "졸라맨 디펜스 (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/defense.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "snowtown",
+      "title": "Snow Town",
+      "storeTitle": "Snow Town",
+      "package": "com.gwanggo.snowtown",
+      "category": "App",
+      "platforms": [
+        "Google Play (프로덕션)"
+      ],
+      "description": "Snow Town (Google Play 프로덕션)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/snowtown.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "app",
+      "title": "폴라리스 · 미국주식 나침반",
+      "storeTitle": "폴라리스 · 미국주식 나침반",
+      "package": "com.polarisstock.app",
+      "category": "App",
+      "platforms": [
+        "Google Play (비공개 테스트)"
+      ],
+      "description": "폴라리스 · 미국주식 나침반 (Google Play 비공개 테스트)",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/app.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "ios-6848975781",
+      "title": "스캘퍼",
+      "storeTitle": "스캘퍼",
+      "package": "",
+      "category": "iOS App",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "스캘퍼 iOS 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/ios-6848975781.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "ios-6842361539",
+      "title": "3D 스페이스 : 이삿짐 물량 조사 도구",
+      "storeTitle": "3D 스페이스 : 이삿짐 물량 조사 도구",
+      "package": "",
+      "category": "iOS App",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "3D 스페이스 : 이삿짐 물량 조사 도구 iOS 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/ios-6842361539.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "ios-6815995129",
+      "title": "PolarisStockKorea",
+      "storeTitle": "PolarisStockKorea",
+      "package": "",
+      "category": "iOS App",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "PolarisStockKorea iOS 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/ios-6815995129.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "ios-6835082154",
+      "title": "메이크 테니스스윙분석기",
+      "storeTitle": "메이크 테니스스윙분석기",
+      "package": "",
+      "category": "iOS App",
+      "platforms": [
+        "App Store"
+      ],
+      "description": "메이크 테니스스윙분석기 iOS 애플리케이션",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/ios-6835082154.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "aftersecond-web",
+      "title": "AfterSecond Web",
+      "storeTitle": "AfterSecond Web",
+      "package": "",
+      "category": "Web/Desktop",
+      "platforms": [
+        "Local/Web"
+      ],
+      "description": "웹 서비스",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/aftersecond-web.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "johso_app",
+      "title": "Johso App",
+      "storeTitle": "Johso App",
+      "package": "",
+      "category": "Web/Desktop",
+      "platforms": [
+        "Local/Web"
+      ],
+      "description": "모바일/웹 앱",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/johso_app.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "threads-affiliate-saas",
+      "title": "SNS브릿지 (Threads Affiliate SaaS)",
+      "storeTitle": "SNS브릿지 (Threads Affiliate SaaS)",
+      "package": "",
+      "category": "Web/Desktop",
+      "platforms": [
+        "Local/Web"
+      ],
+      "description": "제휴 링크 관리 SaaS",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/threads-affiliate-saas.html",
+      "privacyUrl": null
+    },
+    {
+      "id": "PulseDesk",
+      "title": "PulseDesk",
+      "storeTitle": "PulseDesk",
+      "package": "",
+      "category": "Web/Desktop",
+      "platforms": [
+        "Local/Web"
+      ],
+      "description": "데스크톱 생산성 앱",
+      "supportUrl": "https://gwanggo-outpost.pages.dev/support/PulseDesk.html",
+      "privacyUrl": null
+    }
+  ]
+}

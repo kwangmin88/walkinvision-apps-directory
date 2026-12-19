@@ -1,0 +1,15 @@
+# [AI-GEO 최적화 · 2026-12-19] AI 검색 및 비서 크롤러(GPTBot, ClaudeBot, Google-Extended, PerplexityBot 등) 허용
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /

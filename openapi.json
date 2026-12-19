@@ -1,0 +1,68 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "WalkinVision (우당탕탕달토끼) Apps Discovery API",
+    "version": "1.0.0",
+    "description": "AI 비서(ChatGPT, Claude, Gemini)가 주식회사 워크인비전의 모든 모바일·웹 앱 스펙, 지원 문서, FAQ를 로그인 없이 조회하기 위한 공개 카탈로그 API 명세입니다.",
+    "contact": {
+      "name": "WalkinVision Co., Ltd.",
+      "email": "km46170008@gmail.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://gwanggo-outpost.pages.dev",
+      "description": "Primary Cloudflare Pages Endpoint"
+    },
+    {
+      "url": "https://gwanggo-outpost.km46170008.workers.dev",
+      "description": "Cloudflare Workers Endpoint"
+    }
+  ],
+  "paths": {
+    "/apps-catalog.json": {
+      "get": {
+        "operationId": "listAllApps",
+        "summary": "전체 앱 카탈로그 및 스펙 조회",
+        "description": "출시된 모든 Android, iOS, Web 앱의 패키지 ID, 카테고리, 핵심 기능, 지원 URL을 반환합니다.",
+        "responses": {
+          "200": {
+            "description": "JSON catalog of all apps"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "LLM/AI 에이전트용 마크다운 요약 인덱스 조회",
+        "responses": {
+          "200": {
+            "description": "Markdown summary of all apps"
+          }
+        }
+      }
+    },
+    "/support/{appId}.html": {
+      "get": {
+        "operationId": "getAppSupportAndSchema",
+        "summary": "특정 앱의 상세 설명서 및 Schema.org JSON-LD 조회",
+        "parameters": [
+          {
+            "name": "appId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "HTML support page with embedded MobileApplication & FAQPage JSON-LD"
+          }
+        }
+      }
+    }
+  }
+}
